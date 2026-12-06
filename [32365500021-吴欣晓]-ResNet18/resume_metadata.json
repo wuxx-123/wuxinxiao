@@ -1,0 +1,53 @@
+{
+  "source_config": {
+    "model": "CIFAR-10 ResNet-18",
+    "epochs": 100,
+    "batch_size": 32,
+    "seed": 42,
+    "train_size": 45000,
+    "validation_size": 5000,
+    "optimizer": "SGD",
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "pretrained": false,
+    "normalization_mean": [
+      0.4914,
+      0.4822,
+      0.4465
+    ],
+    "normalization_std": [
+      0.247,
+      0.2435,
+      0.2616
+    ],
+    "torch": "2.8.0+cu126",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "destination_config": {
+    "model": "CIFAR-10 ResNet-18",
+    "epochs": 100,
+    "batch_size": 32,
+    "seed": 42,
+    "train_size": 45000,
+    "validation_size": 5000,
+    "optimizer": "SGD",
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "pretrained": false,
+    "normalization_mean": [
+      0.4914,
+      0.4822,
+      0.4465
+    ],
+    "normalization_std": [
+      0.247,
+      0.2435,
+      0.2616
+    ],
+    "torch": "2.8.0+cu128",
+    "device": "NVIDIA GeForce RTX 4090"
+  },
+  "resume_epoch": 44
+}
