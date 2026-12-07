@@ -1,0 +1,24 @@
+/mnt/data/wuxinxiao/cifar10_assignment/ViT-B16/pydeps/transformers/utils/generic.py:485: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/wuxinxiao/cifar10_assignment/ViT-B16/pydeps/transformers/utils/generic.py:342: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/mnt/data/wuxinxiao/cifar10_assignment/ViT-B16/pydeps/transformers/utils/generic.py:342: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/home/ubuntu/anaconda3/lib/python3.9/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Some weights of ViTForImageClassification were not initialized from the model checkpoint at google/vit-base-patch16-224-in21k and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"model": "google/vit-base-patch16-224-in21k", "architecture": "ViT-B/16", "pretraining": "ImageNet-21k", "image_size": 128, "frozen_encoder_blocks": 8, "epochs": 12, "batch_size": 8, "gradient_accumulation": 4, "effective_batch_size": 32, "seed": 42, "optimizer": "AdamW", "lr": 5e-05, "weight_decay": 0.01, "train_size": 45000, "validation_size": 5000, "torch": "2.8.0+cu128", "device": "NVIDIA GeForce RTX 4090"}
+Epoch 1/12 loss=0.4355 val=95.18% best=95.18% seconds=195.5 vram=0.8GiB
+Epoch 2/12 loss=0.1497 val=96.14% best=96.14% seconds=195.6 vram=0.8GiB
+Epoch 3/12 loss=0.1034 val=96.20% best=96.20% seconds=185.8 vram=0.8GiB
+Epoch 4/12 loss=0.0741 val=96.72% best=96.72% seconds=186.5 vram=0.8GiB
+Epoch 5/12 loss=0.0554 val=96.80% best=96.80% seconds=187.0 vram=0.8GiB
+Epoch 6/12 loss=0.0446 val=96.84% best=96.84% seconds=190.5 vram=0.8GiB
+Epoch 7/12 loss=0.0346 val=96.92% best=96.92% seconds=190.7 vram=0.8GiB
+Epoch 8/12 loss=0.0292 val=96.86% best=96.92% seconds=192.8 vram=0.8GiB
+Epoch 9/12 loss=0.0210 val=97.00% best=97.00% seconds=189.7 vram=0.8GiB
+Epoch 10/12 loss=0.0199 val=96.92% best=97.00% seconds=187.4 vram=0.8GiB
+Epoch 11/12 loss=0.0184 val=97.06% best=97.06% seconds=187.7 vram=0.8GiB
+Epoch 12/12 loss=0.0155 val=97.02% best=97.06% seconds=191.9 vram=0.8GiB
+FINAL {"selected_epoch": 11, "validation_accuracy": 0.9706, "test_correct": 9650, "test_total": 10000, "test_accuracy": 0.965, "target_reached": true}
