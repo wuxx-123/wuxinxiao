@@ -26,14 +26,14 @@ ResNet-18 使用 45,000 张 CIFAR-10 训练图训练，另以固定种子分层�
 - `cifar10_tutorial.ipynb`：教学模型已执行笔记本及输出。
 - `cifar_net.pt`：教学模型权重。
 - `改进模型CIFAR-ECNN/`：CIFAR-ECNN 定义、权重、训练记录和实测结果。
-- `[32365500021-吴欣晓]-ResNet18/`：ResNet-18 训练与独立测试脚本、配置、逐轮记录、划分、结果及权重。
-- `[32365500021-吴欣晓]-ViT-B16（效果最好）/`：适配服务器显存的 ImageNet-21k 微调实验，含约 54 MiB 的 FP16 微调参数及独立评测脚本。RTX 4090 完成 12 轮；验证集最佳为第 11 轮（97.06%），官方测试集一次评估为 9,650/10,000（96.50%）。
+- `[32365500021-吴欣晓]-CIFAR10作业-ResNet18/`：ResNet-18 训练与独立测试脚本、配置、逐轮记录、划分、结果及权重。
+- `[32365500021-吴欣晓]-CIFAR10作业-ViT-B16（效果最好）/`：适配服务器显存的 ImageNet-21k 微调实验，含约 54 MiB 的 FP16 微调参数及独立评测脚本。RTX 4090 完成 12 轮；验证集最佳为第 11 轮（97.06%），官方测试集一次评估为 9,650/10,000（96.50%）。
 - `课堂记录单.docx`：实验记录。
 - `LICENSE`：PyTorch 原教程许可。
 
 ## 运行
 
-安装 Python、PyTorch、torchvision、matplotlib 和 Jupyter 后可运行教学笔记本。使用 `python [32365500021-吴欣晓]-ResNet18/predict.py --data data` 可载入 ResNet-18 权重并评估 CIFAR-10 测试集；使用 `python [32365500021-吴欣晓]-ViT-B16（效果最好）/predict.py --data data` 可下载 ImageNet-21k 基础权重、加载随包提供的 FP16 微调参数并复测 ViT-B/16。若尚无数据，可给任一命令加 `--download`。CIFAR-10 原始数据不随仓库上传。
+安装 Python、PyTorch、torchvision、matplotlib 和 Jupyter 后可运行教学笔记本。使用 `python [32365500021-吴欣晓]-CIFAR10作业-ResNet18/predict.py --data data` 可载入 ResNet-18 权重并评估 CIFAR-10 测试集；使用 `python [32365500021-吴欣晓]-CIFAR10作业-ViT-B16（效果最好）/predict.py --data data` 可下载 ImageNet-21k 基础权重、加载随包提供的 FP16 微调参数并复测 ViT-B/16。若尚无数据，可给任一命令加 `--download`。CIFAR-10 原始数据不随仓库上传。
 
 源教程：https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
 
