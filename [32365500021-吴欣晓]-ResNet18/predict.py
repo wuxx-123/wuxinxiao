@@ -15,7 +15,7 @@ def build_model():
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--data',default='data',help='CIFAR-10 data directory')
-    parser.add_argument('--weights',default='ResNet18/resnet18_cifar10.pt')
+    parser.add_argument('--weights',default='[32365500021-吴欣晓]-ResNet18/resnet18_cifar10.pt')
     parser.add_argument('--download',action='store_true')
     args=parser.parse_args()
     torch.set_num_threads(2)

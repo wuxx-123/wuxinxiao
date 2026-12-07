@@ -14,7 +14,7 @@ MODEL_ID = "google/vit-base-patch16-224-in21k"
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data", default="data")
-    parser.add_argument("--weights", default="ViT-B16/finetuned_blocks_fp16.safetensors")
+    parser.add_argument("--weights", default="[32365500021-吴欣晓]-ViT-B16（效果最好）/results/finetuned_blocks_fp16.safetensors")
     parser.add_argument("--download", action="store_true")
     args = parser.parse_args()
 
