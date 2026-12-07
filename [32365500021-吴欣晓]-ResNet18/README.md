@@ -1,5 +1,8 @@
 # CIFAR-10 ResNet-18 补充实验
 
+- 班级：机器（科创）241
+- 姓名：吴欣晓
+- 学号：32365500021
 - torchvision ResNet-18，CIFAR stem，随机初始化，无预训练。
 - 训练 45,000 张；从官方训练集分层留出 5,000 张验证；随机种子 42。
 - SGD lr=0.1、momentum=0.9、weight_decay=0.0005；余弦退火；batch=32；100 轮。
