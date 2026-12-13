@@ -1,0 +1,3 @@
+{
+  "note": "Superseded by the fixed combined AutoAttack + untargeted margin-PGD evaluation. See ../autoattack_pgd_margin_eps8/combined_metrics.json. The isolated targeted search is retained only as a sample artifact. Do not use it as the aggregate result."
+}

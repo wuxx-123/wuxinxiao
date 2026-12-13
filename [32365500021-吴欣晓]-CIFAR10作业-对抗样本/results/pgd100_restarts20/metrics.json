@@ -1,0 +1,85 @@
+{
+  "protocol": {
+    "attack": "PGD with random start",
+    "epsilon": 0.0313725490196,
+    "alpha": 0.0078431372549,
+    "steps": 100,
+    "norm": "L_inf in raw [0,1] RGB space, clipped to [0,1]",
+    "restarts": 20,
+    "subset": "test indices 0..999",
+    "untargeted": "maximize CE(true label)",
+    "targeted": "cyclic target=(true_class+1) mod 10, minimize CE(target)",
+    "targeted_denominator": "clean-correct examples in each source class",
+    "device": "cuda"
+  },
+  "models": {
+    "Teacher CNN": {
+      "sample_test_image_1": {
+        "index": 1,
+        "label": 8,
+        "clean_prediction": 8,
+        "untargeted_pgd_prediction": 1,
+        "target_class": 9,
+        "targeted_pgd_prediction": 9,
+        "clean_ce_true": 0.27600759267807007,
+        "untargeted_pgd_ce_true": 5.750763416290283,
+        "targeted_ce_target": 0.07199706882238388,
+        "actual_linf_untargeted": 0.03137257695198059,
+        "actual_linf_targeted": 0.03137257695198059
+      },
+      "clean_correct": 565,
+      "clean_accuracy": 0.565,
+      "untargeted_pgd_correct": 2,
+      "untargeted_pgd_accuracy": 0.002,
+      "untargeted_flipped_from_clean_correct": 563,
+      "untargeted_flip_rate_clean_correct": 0.9964601769911504,
+      "untargeted_mean_ce_true": 6.025916831970215,
+      "targeted_success": 433,
+      "targeted_success_rate_clean_correct": 0.7663716814159292,
+      "targeted_mean_ce_target": 0.8591789245605469,
+      "clean_mean_ce_true": 1.1934702563285828,
+      "cyclic_target_by_source_class": {
+        "0": {
+          "eligible": 37,
+          "target_success": 20
+        },
+        "1": {
+          "eligible": 53,
+          "target_success": 36
+        },
+        "2": {
+          "eligible": 52,
+          "target_success": 48
+        },
+        "3": {
+          "eligible": 28,
+          "target_success": 27
+        },
+        "4": {
+          "eligible": 44,
+          "target_success": 36
+        },
+        "5": {
+          "eligible": 39,
+          "target_success": 26
+        },
+        "6": {
+          "eligible": 72,
+          "target_success": 71
+        },
+        "7": {
+          "eligible": 70,
+          "target_success": 26
+        },
+        "8": {
+          "eligible": 88,
+          "target_success": 82
+        },
+        "9": {
+          "eligible": 82,
+          "target_success": 61
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "protocol": {
+    "attack": "untargeted FGSM maximizing CE on true label",
+    "random_control": "independent random +/- epsilon sign per input channel and pixel",
+    "epsilon_units": "raw RGB pixel scale [0,1], before normalization",
+    "epsilon_values": [
+      0.0,
+      0.00784313725490196,
+      0.01568627450980392,
+      0.03137254901960784
+    ],
+    "images": "official CIFAR-10 test indices 0..limit-1, same fixed examples for both models",
+    "originally_correct_flip_denominator": "number clean-correct in the same evaluated subset",
+    "teacher_weights": "adversarial/cifar_net.pt",
+    "vit_base": "google/vit-base-patch16-224-in21k",
+    "vit_finetuned_weights": "ViT-B16/results/finetuned_blocks_fp16.safetensors",
+    "device": "cuda"
+  },
+  "models": {
+    "Teacher CNN": {
+      "sample_test_image_1": {
+        "index": 1,
+        "true_label": 8,
+        "clean_prediction": 8,
+        "clean_true_label_cross_entropy": 0.27600178122520447,
+        "adversarial_prediction": 1,
+        "adversarial_true_label_cross_entropy": 4.052363395690918,
+        "epsilon": 0.03137254901960784,
+        "max_abs_pixel_delta": 0.03137257695198059,
+        "pixels_clipped_at_0_or_1": 107
+      },
+      "first_1000_test_images": {
+        "count": 1000,
+        "clean_correct": 565,
+        "initially_correct": 565,
+        "metrics": {
+          "clean": {
+            "correct": 565,
+            "accuracy": 0.565,
+            "mean_true_label_cross_entropy": 1.1934702563285828
+          },
+          "fgsm_2_255": {
+            "correct": 316,
+            "accuracy": 0.316,
+            "flipped_from_initially_correct": 249,
+            "flip_rate_of_initially_correct": 0.4407079646017699,
+            "mean_true_label_cross_entropy": 1.9113836917877198
+          },
+          "fgsm_4_255": {
+            "correct": 157,
+            "accuracy": 0.157,
+            "flipped_from_initially_correct": 408,
+            "flip_rate_of_initially_correct": 0.7221238938053097,
+            "mean_true_label_cross_entropy": 2.564601261138916
+          },
+          "fgsm_8_255": {
+            "correct": 51,
+            "accuracy": 0.051,
+            "flipped_from_initially_correct": 514,
+            "flip_rate_of_initially_correct": 0.9097345132743363,
+            "mean_true_label_cross_entropy": 3.612914077758789
+          },
+          "random_2_255": {
+            "correct": 566,
+            "accuracy": 0.566,
+            "flipped_from_initially_correct": 5,
+            "flip_rate_of_initially_correct": 0.008849557522123894,
+            "mean_true_label_cross_entropy": 1.1923278861045838
+          },
+          "random_4_255": {
+            "correct": 572,
+            "accuracy": 0.572,
+            "flipped_from_initially_correct": 10,
+            "flip_rate_of_initially_correct": 0.017699115044247787,
+            "mean_true_label_cross_entropy": 1.1919334950447082
+          },
+          "random_8_255": {
+            "correct": 586,
+            "accuracy": 0.586,
+            "flipped_from_initially_correct": 14,
+            "flip_rate_of_initially_correct": 0.024778761061946902,
+            "mean_true_label_cross_entropy": 1.1946399517059325
+          }
+        }
+      }
+    },
+    "ViT-B/16": {
+      "sample_test_image_1": {
+        "index": 1,
+        "true_label": 8,
+        "clean_prediction": 8,
+        "clean_true_label_cross_entropy": 0.00042512916843406856,
+        "adversarial_prediction": 8,
+        "adversarial_true_label_cross_entropy": 0.022149095311760902,
+        "epsilon": 0.03137254901960784,
+        "max_abs_pixel_delta": 0.03137257695198059,
+        "pixels_clipped_at_0_or_1": 90
+      },
+      "first_1000_test_images": {
+        "count": 1000,
+        "clean_correct": 970,
+        "initially_correct": 970,
+        "metrics": {
+          "clean": {
+            "correct": 970,
+            "accuracy": 0.97,
+            "mean_true_label_cross_entropy": 0.12550155395874754
+          },
+          "fgsm_2_255": {
+            "correct": 549,
+            "accuracy": 0.549,
+            "flipped_from_initially_correct": 421,
+            "flip_rate_of_initially_correct": 0.43402061855670104,
+            "mean_true_label_cross_entropy": 3.0664661293029787
+          },
+          "fgsm_4_255": {
+            "correct": 474,
+            "accuracy": 0.474,
+            "flipped_from_initially_correct": 496,
+            "flip_rate_of_initially_correct": 0.511340206185567,
+            "mean_true_label_cross_entropy": 3.5941405448913573
+          },
+          "fgsm_8_255": {
+            "correct": 440,
+            "accuracy": 0.44,
+            "flipped_from_initially_correct": 530,
+            "flip_rate_of_initially_correct": 0.5463917525773195,
+            "mean_true_label_cross_entropy": 3.6699581718444825
+          },
+          "random_2_255": {
+            "correct": 958,
+            "accuracy": 0.958,
+            "flipped_from_initially_correct": 14,
+            "flip_rate_of_initially_correct": 0.01443298969072165,
+            "mean_true_label_cross_entropy": 0.1497012334424071
+          },
+          "random_4_255": {
+            "correct": 950,
+            "accuracy": 0.95,
+            "flipped_from_initially_correct": 25,
+            "flip_rate_of_initially_correct": 0.02577319587628866,
+            "mean_true_label_cross_entropy": 0.1910442791027017
+          },
+          "random_8_255": {
+            "correct": 928,
+            "accuracy": 0.928,
+            "flipped_from_initially_correct": 49,
+            "flip_rate_of_initially_correct": 0.050515463917525774,
+            "mean_true_label_cross_entropy": 0.2884641353455372
+          }
+        }
+      }
+    }
+  }
+}
