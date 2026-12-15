@@ -17,9 +17,9 @@
 
 ## 文件
 
-- `cifar10_fgsm.ipynb`：只保留 AutoAttack plus 这一节，4 个代码单元带实跑输出。
+- `对抗样本_AutoAttack-plus_100%记录.ipynb`：100% 那一组的完整记录，只保留 AutoAttack plus 这一节，4 个代码单元带实跑输出。
 - `课堂记录单.docx`：从 90.97% 到 100% 的过程、两档计数、10 类定向结果、踩过的坑。
-- `figures/`：图 1（FGSM 前后对照与扰动方向）、图 2（非定向与定向对照）。
+- `figures/`：图 1 FGSM 前后对照与扰动方向、图 2 AutoAttack plus（8/255）攻破示例、图 3 各攻击翻错率对比与组合协议内部推进、图 4 非定向与定向对照。
 - `results/autoattack_plus_eps8_seed0/metrics.json`：8/255 这次评测的协议信息与逐图结果。
 - `scripts/run_autoattack_plus_seed0.py`：复现脚本，默认跑 8/255 与 16/255 两档。
 - `teacher_checkpoint/cifar_net.pt`：245 KB 教师备用权重。

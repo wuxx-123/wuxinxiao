@@ -59,7 +59,7 @@
 ```bash
 python [32365500021-吴欣晓]-CIFAR10作业-ResNet18/predict.py --data data
 python [32365500021-吴欣晓]-CIFAR10作业-ViT-B16（效果最好）/predict.py --data data
-jupyter nbconvert --to notebook --execute --inplace [32365500021-吴欣晓]-CIFAR10作业三-对抗样本/cifar10_fgsm.ipynb
+jupyter nbconvert --to notebook --execute --inplace "[32365500021-吴欣晓]-CIFAR10作业三-对抗样本/对抗样本_AutoAttack-plus_100%记录.ipynb"
 ```
 
 数据未随仓库上传，若本机尚无 CIFAR-10 可加 `--download`；ViT 的公开 ImageNet-21k 基础权重会自动下载。CIFAR-10 原始数据集不在提交包内。
