@@ -26,6 +26,8 @@
 
 ## 复现
 
+notebook 可以直接从头跑：`data/` 里没有 CIFAR-10 时会自动下载，缺 `autoattack` 时会先 `pip install autoattack`，两档预算各跑一遍，最后一张表就是 565/565 = 100%。也可以走脚本：
+
 ```bash
 pip install torch torchvision autoattack
 python scripts/run_autoattack_plus_seed0.py --data data --eps 8 16
