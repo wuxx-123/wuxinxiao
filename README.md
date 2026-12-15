@@ -48,8 +48,8 @@
 
 ## 作业三：模型与文件
 
-- `[32365500021-吴欣晓]-CIFAR10作业三-对抗样本/cifar10_fgsm.ipynb`：**已保存执行输出**的笔记本，只保留 AutoAttack plus 这一节——环境与依赖、教师 CNN 结构与权重加载、clean 基线 56.5%、8/255 与 16/255 两档攻击的逐图结果。
-- 同目录 `课堂记录单.docx`（含从非 100% 到 100% 的过程）、`figures/test1_fgsm_eps8.png` 与 `figures/test1_pgd_targeted_compare.png`、`results/autoattack_plus_eps8_seed0/metrics.json`、`scripts/run_autoattack_plus_seed0.py`、`teacher_checkpoint/cifar_net.pt`（245 KB）。
+- `[32365500021-吴欣晓]-CIFAR10作业三-对抗样本/cifar10_fgsm.ipynb`：**已保存执行输出**的笔记本，环境与依赖、教师 CNN 结构与权重加载、clean 基线 56.5%、梯度形状 (1,3,32,32) 与一步 FGSM 两档计数、以及 8/255 与 16/255 两档 AutoAttack plus 的逐图结果。
+- 同目录 `课堂记录单.docx`（含从非 100% 到 100% 的过程）、`figures/` 四张图（FGSM 前后对照、AutoAttack plus 攻破示例、各攻击对比、非定向与定向对照）、`results/autoattack_plus_eps8_seed0/metrics.json`、`scripts/run_autoattack_plus_seed0.py`、`teacher_checkpoint/cifar_net.pt`（245 KB）。
 - 其它预算与其它攻击的脚本、逐图 JSON 只在课程提交包里给老师，不放进仓库。
 
 ## 运行
@@ -59,7 +59,7 @@
 ```bash
 python [32365500021-吴欣晓]-CIFAR10作业-ResNet18/predict.py --data data
 python [32365500021-吴欣晓]-CIFAR10作业-ViT-B16（效果最好）/predict.py --data data
-jupyter nbconvert --to notebook --execute --inplace "[32365500021-吴欣晓]-CIFAR10作业三-对抗样本/对抗样本_AutoAttack-plus_100%记录.ipynb"
+jupyter nbconvert --to notebook --execute --inplace "[32365500021-吴欣晓]-CIFAR10作业三-对抗样本/cifar10_fgsm.ipynb"
 ```
 
 数据未随仓库上传，若本机尚无 CIFAR-10 可加 `--download`；ViT 的公开 ImageNet-21k 基础权重会自动下载。CIFAR-10 原始数据集不在提交包内。
